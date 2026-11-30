@@ -19,6 +19,9 @@
   # yazi
   programs.yazi.enable = true;
 
+  # default editor
+  programs.bash.enable = true;
+
   #input methods
   i18n.inputMethod = {
     enable = true;
