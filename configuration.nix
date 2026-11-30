@@ -184,6 +184,14 @@
     vesktop
     claude-code
     git
+
+    (python3.withPackages (
+      python-pkgs: with python-pkgs; [
+        pandas
+        numpy
+        matplotlib
+      ]
+    ))
   ];
 
   # Disable password
