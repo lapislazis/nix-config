@@ -16,6 +16,9 @@
     inputs.nixvim.homeModules.default
   ];
 
+  # yazi
+  programs.yazi.enable = true;
+
   #input methods
   i18n.inputMethod = {
     enable = true;
@@ -61,6 +64,13 @@
   programs.alacritty = {
     enable = true;
     settings.general.import = [ "~/.config/alacritty/themes/noctalia.toml" ];
+  };
+
+  # kitty config
+  programs.kitty = {
+    enable = true;
+    settings.include = "~/.config/kitty/themes/noctalia.conf";
+    settings.confirm_os_window_close = 0;
   };
 
   # nixvim config
@@ -177,7 +187,7 @@
       "Mod+O".toggle-overview = { };
       "Mod+S".screenshot = { };
 
-      "Mod+Return".spawn = lib.getExe pkgs.alacritty;
+      "Mod+Return".spawn = lib.getExe pkgs.kitty;
       "Mod+B".spawn = lib.getExe pkgs.firefox;
       #"Mod+D".spawn-sh = "${lib.getExe pkgs.rofi} -show drun";
       "Mod+D".spawn-sh = "noctalia msg panel-toggle launcher";

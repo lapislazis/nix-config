@@ -176,7 +176,7 @@
     qchem.orca
     xwayland-satellite
     alacritty
-    yazi
+    kitty
     imv
     zathura
     bitwarden-cli
