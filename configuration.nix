@@ -184,6 +184,7 @@
     vesktop
     claude-code
     git
+    avogadro2
 
     (python3.withPackages (
       python-pkgs: with python-pkgs; [
