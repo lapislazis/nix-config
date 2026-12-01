@@ -185,6 +185,8 @@
     claude-code
     git
     avogadro2
+    gfortran
+    fortran-fpm
 
     (python3.withPackages (
       python-pkgs: with python-pkgs; [
